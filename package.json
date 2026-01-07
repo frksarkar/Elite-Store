@@ -1,6 +1,10 @@
 {
 	"name": "Elite-Store",
 	"private": true,
+	"author": {
+		"name": "Omar_Faruk_sarkar",
+		"url": "https://github.com/Omar-Faruk-Sarkar"
+	},
 	"version": "0.0.0",
 	"type": "module",
 	"scripts": {
